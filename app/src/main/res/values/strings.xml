@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Animal Crossing Player</string>
+    <string name="location_label">Location:</string>
+    <string name="default_location">Cambridge, MA 02141</string>
+    <string name="current_time">Current Time:</string>
+    <string name="current_weather">Weather:</string>
+    <string name="now_playing">Now Playing:</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="change_location">Change Location</string>
+    <string name="change_weather">Change Weather</string>
+    <string name="enter_location">Enter location (e.g., Cambridge, MA 02141)</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="network_unavailable">Network unavailable. Using random weather.</string>
+    <string name="loop">Loop</string>
+    <string-array name="end_of_song_options">
+        <item>@string/loop</item>
+        <item>@string/shuffle</item>
+    </string-array>
+</resources>
+
